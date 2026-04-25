@@ -131,7 +131,7 @@ function drawSyncPrompt() {
   textAlign(CENTER, CENTER);
   textSize(11);
   textFont('Inter');
-  text("CLICK TO START WEAVE", 0, 0);
+  text("TOUCH TO START WEAVE", 0, 0);
   pop();
 }
 
